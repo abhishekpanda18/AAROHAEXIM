@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Shipment | Aaroha World Exim</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- Paste Navigation Bar here -->
+    <main class="max-w-xl mx-auto px-6 py-16">
+        <div class="bg-white p-8 rounded-2xl shadow-xl border space-y-6">
+            <div class="text-center">
+                <i class="fa-solid fa-crosshairs text-4xl text-blue-600 mb-2"></i>
+                <h2 class="text-2xl font-bold">Global System Tracker</h2>
+                <p class="text-sm text-slate-400">Query mock records using any sample code string.</p>
+            </div>
+            <div class="flex gap-2">
+                <input id="tracking-id" type="text" value="AWE-99823-X" class="bg-slate-50 border rounded-xl px-4 py-3 text-sm flex-grow font-mono font-bold">
+                <button onclick="runSimulation()" class="bg-blue-900 text-white px-5 py-3 rounded-xl text-sm font-semibold">Query Matrix</button>
+            </div>
+            <div id="result" class="border-t pt-4">
+                <p class="text-xs text-slate-400 italic">Awaiting secure tracking vector inputs...</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function runSimulation() {
+            const res = document.getElementById('result');
+            res.innerHTML = `<p class="text-sm text-blue-600 animate-pulse font-medium"><i class="fa-solid fa-spinner fa-spin mr-1"></i> Calling secure manifest arrays...</p>`;
+            setTimeout(() => {
+                res.innerHTML = `
+                    <div class="bg-emerald-50 border border-emerald-200 p-4 rounded-xl">
+                        <span class="text-xs text-emerald-800 font-bold block">✓ Routing Confirmed</span>
+                        <span class="text-xs text-slate-500">Cargo cleared customs matrix. Expected layout delivery on schedule.</span>
+                    </div>`;
+            }, 800);
+        }
+    </script>
+</body>
+</html>

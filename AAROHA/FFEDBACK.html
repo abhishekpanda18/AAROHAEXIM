@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Hub | Aaroha World Exim</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- Paste Navigation Bar here -->
+    <main class="max-w-lg mx-auto px-6 py-16">
+        <form onsubmit="event.preventDefault(); alert('Evaluation compiled successfully.');" class="bg-white p-8 rounded-2xl border space-y-4">
+            <h2 class="text-2xl font-bold">Corporate Evaluation Loop</h2>
+            <div>
+                <label class="text-xs uppercase font-bold text-slate-500 block mb-1">Operational Rating</label>
+                <select class="w-full bg-slate-50 border rounded-lg p-2.5 text-sm">
+                    <option>Excellent — Seamless Execution</option>
+                    <option>Adequate Performance</option>
+                </select>
+            </div>
+            <div>
+                <label class="text-xs uppercase font-bold text-slate-500 block mb-1">Remarks</label>
+                <textarea rows="4" class="w-full bg-slate-50 border rounded-lg p-2.5 text-sm" placeholder="Input operational overview metrics..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-blue-900 text-white py-3 rounded-lg font-medium text-sm">Submit System Review</button>
+        </form>
+    </main>
+</body>
+</html>
